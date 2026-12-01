@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kris102.github.io/cambridge-english-school/sitemap.xml

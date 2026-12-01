@@ -212,7 +212,7 @@ section { padding: 100px 0; }
 .note-card > :last-child { margin-bottom: 0; }
 
 /* ============ Admissions ============ */
-.admissions { padding: 40px 0 100px; }
+.admissions { padding: 40px 0 56px; }
 .admissions-inner { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 56px; align-items: start; background: var(--red); color: #fff; border-radius: 32px; padding: 64px 56px; max-width: calc(var(--max) - 56px); margin: 0 auto; }
 .admissions .eyebrow { color: var(--flame-soft); }
 .admissions h2 { font-size: clamp(2rem, 4.2vw, 3.4rem); }
@@ -234,7 +234,7 @@ section { padding: 100px 0; }
 .admissions .btn-primary:hover { background: var(--flame-soft); color: var(--ink); }
 
 /* ============ Enquiry ============ */
-.enquire { padding: 56px 0 24px; }
+.enquire { padding: 0 0 90px; }
 .enquire-card { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center; background: var(--ink); color: #fff; border-radius: 32px; padding: 56px; }
 .enquire-card .eyebrow { color: var(--flame-soft); }
 .enquire-card h2 { font-size: clamp(2rem, 4vw, 3.2rem); }

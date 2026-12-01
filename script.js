@@ -70,7 +70,7 @@ onScroll();
 (function () {
   const lb = document.getElementById('lightbox');
   const img = document.getElementById('lbImg');
-  document.querySelectorAll('.mosaic .m').forEach(btn => {
+  document.querySelectorAll('.mosaic .m, .bento .m').forEach(btn => {
     btn.addEventListener('click', () => {
       img.src = btn.dataset.full;
       img.alt = btn.dataset.alt || '';
